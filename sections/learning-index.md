@@ -198,3 +198,4 @@
 - [来源与整理说明](../library/amoo/sources.md)
 - [Amoo 真机实测结果（资料整理）](../library/amoo/test-results.md)
 - [STEPX Neo 纯边框保护框 v0.1.4 · STEP 实体版](../research/neo-slim-bumper/README.md)
+- [JIAYU STUDIO｜音乐科技研究计划与进度](../research/music-technology/README.md)

@@ -16,6 +16,7 @@ JIAYU STUDIO 的开发作品、原创教程与产品研究。按四大板块浏�
 
 探索 Neo 的硬件与软件，让设备能力进入具体作品。
 
+- [音乐科技研究计划与进度](research/music-technology/README.md)　`软件开发` `开发实战`
 - [Neo 背屏开发](guides/neo-matrix/README.md)　`硬件开发` `软件开发` `开发实战`
 - [Neo 纯边框保护框](research/neo-slim-bumper/README.md)　`硬件开发`
 - [Agent Touch](guides/neo-agent-touch/README.md)　`软件开发` `Amoo`

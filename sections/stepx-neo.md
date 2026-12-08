@@ -6,6 +6,7 @@
 
 | 项目与资料 | 标签 | 内容 |
 | --- | --- | --- |
+| [音乐科技研究计划与进度](../research/music-technology/README.md) | `软件开发` `开发实战` | Agent 调音台、现场声学检测、PLAY 和合唱排练工具；分别记录现有证据与下一步验证。 |
 | [Neo 背屏开发](../guides/neo-matrix/README.md) | `硬件开发` `软件开发` `开发实战` | 理解 17×23 灰度点阵与播放流程，附 Step Studio 示例和开发视频。 |
 | [Neo 纯边框保护框](../research/neo-slim-bumper/README.md) | `硬件开发` | 原创参数化边框研究，提供 STEP 实体、打印模型与源码。v0.1.4 待打印和实机试装。 |
 | [Agent Touch](../guides/neo-agent-touch/README.md) | `软件开发` `Amoo` | 通过聊天与侧边对话执行手机任务，查看安装说明、源码和已验证范围。 |

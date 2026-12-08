@@ -1,7 +1,7 @@
 {
   "title": "StepX Neo 研究所",
   "maintainer": "JiayuStudio",
-  "updated": "2026-11-23",
+  "updated": "2026-12-09",
   "projects": [
     {
       "title": "免 ROOT 使用 Google Play：GBox 手机教程",
@@ -524,14 +524,14 @@
       ]
     },
     "counts": {
-      "local_documents": 194,
+      "local_documents": 195,
       "external_references": 3,
       "by_root": {
         "courses": 112,
         "guides": 59,
         "official": 5,
         "library": 17,
-        "research": 1
+        "research": 2
       },
       "archived": 45,
       "supporting_references": 24
@@ -5150,6 +5150,29 @@
         "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/research/neo-slim-bumper/README.md",
         "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/research/neo-slim-bumper/README.md",
         "inventory_checked": "2026-11-17"
+      },
+      {
+        "id": "doc:research/music-technology/README.md",
+        "title": "JIAYU STUDIO｜音乐科技研究计划与进度",
+        "path": "research/music-technology/README.md",
+        "kind": "learning_document",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/research/music-technology/README.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/research/music-technology/README.md",
+        "sha256": "224cb90a0e10cd83f70a943018c7415bc30fd6c0241dbb4e4ea5f450277ee397",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-08",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "inventory_only; preserve_verification_limits_in_source",
+        "source_notes": "官方链接仅供核查；缺少链接不代表无来源，详见原文。",
+        "verification_record": "maintenance/2026-10-23-review.md",
+        "replacement_path": null,
+        "retirement_reason": null
       }
     ],
     "external_documents": [
@@ -5266,6 +5289,17 @@
       "summary": "理解 17×23 灰度点阵与播放流程，附 Step Studio 示例和开发视频。",
       "path": "guides/neo-matrix/README.md",
       "version": "1.0.0"
+    },
+    {
+      "id": "music-technology-research",
+      "title": "音乐科技研究计划与进度",
+      "section": "stepx-neo",
+      "tags": [
+        "软件开发",
+        "开发实战"
+      ],
+      "summary": "Agent 调音台、现场声学检测、PLAY 和合唱排练助手的进度与验证计划。",
+      "path": "research/music-technology/README.md"
     },
     {
       "id": "neo-slim-bumper",
