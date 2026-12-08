@@ -10,7 +10,6 @@
 
 ## StepX Neo 开发研究
 
-- [音乐科技研究计划与进度](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/research/music-technology/README.md) | tags: 软件开发, 开发实战
 - [Neo 背屏开发](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/neo-matrix/README.md) | tags: 硬件开发, 软件开发, 开发实战
 - [Neo 纯边框保护框](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/research/neo-slim-bumper/README.md) | tags: 硬件开发
 - [Agent Touch](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/neo-agent-touch/README.md) | tags: 软件开发, Amoo

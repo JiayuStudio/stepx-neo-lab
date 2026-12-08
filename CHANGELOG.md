@@ -2,7 +2,7 @@
 
 ## 2026-12-09 · 音乐科技研究页
 
-- 新增四项音乐科技研究进度。明确 Agent 调音台的单通道试验范围、人工接管及 Mac / STEPX Neo 验收路线。
+- 音乐科技研究路线图已迁往 [家宇工作室独立音乐科技研究项目](https://github.com/JiayuStudio/music-technology-research)。研究所不再收录其进度表。
 
 ## 2026-11-06 · STEPX Neo 纯边框 v0.1.4
 
