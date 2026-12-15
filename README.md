@@ -1,5 +1,17 @@
 # StepX Neo 研究所
 
+## 当前开发项目 · [声跃 VoxLeap](https://github.com/JiayuStudio/VoxLeap)
+
+专为 StepX Neo 设计的实时语音操控应用。希望你能一边浏览列表，一边说“往下滑……停，往回一点，打开第二个”，由手机在本地听懂指令、找到目标并执行。
+
+**进度 · 2026-12-16**　已完成首轮可行性研究和测试设计，尚无可安装版本。下一步在真机上验证断开 ADB 后的跨应用点击，以及 Amoo 唤起后的持续收音。
+
+**性能目标**　从新画面出现到首次正确点击，争取控制在 200 ms 内。控件定位和纯视觉定位将分别实测。
+
+[开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
+
+---
+
 JIAYU STUDIO 的开发作品、原创教程与产品研究。按四大板块浏览，每个项目可以带多个标签。
 
 [研究所网站](https://stepxneo.jiayustudio.dpdns.org/) · [Agent 入口](llms.txt) · [结构化目录](catalog.json)
