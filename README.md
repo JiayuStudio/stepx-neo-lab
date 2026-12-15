@@ -4,11 +4,11 @@
 
 专为 StepX Neo 设计的实时语音操控应用。希望你能一边浏览列表，一边说“往下滑……停，往回一点，打开第二个”，由手机在本地听懂指令、找到目标并执行。
 
-**进度 · 2026-12-16**　0.0.4 已移植 Freefall 部分快捷口令逻辑。断开主机 ADB 服务后，StepX Neo 独立处理同一组合成口令三轮，30/30 条有对应的列表绘制变化。停止从话音结束到最后位移的中位数为 264 ms，仍需真人复测。
+**进度 · 2026-12-16**　0.0.5 在 StepX Neo 上测试个人停止词检测。独立合成口播三轮确认生效 22/30，起声后 200 ms 内生效 0/30，话音结束后 200 ms 内生效 20/30。仍有漏停和误停，Amoo 唤起返回 40002。
 
-**下一步**　降低停止延迟，验证真人口令和动态列表。Amoo 唤起仍待解决。
+**下一步**　先减少轻声漏停和近音误停，再用真人口令复测。继续核实 Amoo 唤起条件。
 
-[Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
+[3.6 语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE36.md) · [Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
 
 ---
 

@@ -5302,7 +5302,7 @@
         "软件开发",
         "Amoo"
       ],
-      "summary": "专为 StepX Neo 设计的实时语音操控应用。已移植部分快捷口令逻辑，独立测试列表中三轮共 30 条合成口令均有对应绘制变化，停止延迟与 Amoo 唤起待解决。",
+      "summary": "专为 StepX Neo 设计的实时语音操控应用。0.0.5 在 StepX Neo 上测试个人停止词检测。独立合成口播三轮确认生效 22/30，起声后 200 ms 内生效 0/30，话音结束后 200 ms 内生效 20/30。仍有漏停和误停，Amoo 唤起返回 40002。",
       "path": null,
       "url": "https://github.com/JiayuStudio/VoxLeap"
     },
