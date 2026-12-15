@@ -4,11 +4,11 @@
 
 专为 StepX Neo 设计的实时语音操控应用。希望你能一边浏览列表，一边说“往下滑……停，往回一点，打开第二个”，由手机在本地听懂指令、找到目标并执行。
 
-**进度 · 2026-12-16**　0.0.5 在 StepX Neo 上测试个人停止词检测。独立合成口播三轮确认生效 22/30，起声后 200 ms 内生效 0/30，话音结束后 200 ms 内生效 20/30。仍有漏停和误停，Amoo 唤起返回 40002。
+**进度 · 2026-12-16**　0.1.0 已在 StepX Neo 上安装，支持悬浮开关、离线滚动和确认点选。交付包复测 32 条合成口令，起声后 200 ms 内生效 0/32，话音结束后 30/32。8 次干扰中误停 2 次。
 
-**下一步**　先减少轻声漏停和近音误停，再用真人口令复测。继续核实 Amoo 唤起条件。
+**下一步**　补充真人轻声、近音和环境噪声测试，验证长时间收音、列表变化及手动接管。
 
-[3.6 语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE36.md) · [Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
+[0.1.0 使用与实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V010.md) · [3.6 语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE36.md) · [Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
 
 ---
 
@@ -30,7 +30,7 @@ JIAYU STUDIO 的开发作品、原创教程与产品研究。按四大板块浏�
 
 - [Neo 背屏开发](guides/neo-matrix/README.md)　`硬件开发` `软件开发` `开发实战`
 - [Neo 纯边框保护框](research/neo-slim-bumper/README.md)　`硬件开发`
-- [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)　`软件开发` `Amoo` · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)
+- [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)　`软件开发` `离线语音` · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)
 - [Agent Touch](guides/neo-agent-touch/README.md)　`软件开发` `Amoo`
 - [拓麻歌子](guides/neo-pet/README.md)　`软件开发` `硬件开发`
 - [宝可梦荒野 · Neo 中文适配](guides/pokewilds/README.md)　`软件开发`

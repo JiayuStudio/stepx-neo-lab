@@ -203,7 +203,7 @@
       "section": "stepx-neo",
       "tags": [
         "软件开发",
-        "Amoo"
+        "离线语音"
       ],
       "repository": "https://github.com/JiayuStudio/VoxLeap",
       "category": "实时语音操控",
@@ -5302,7 +5302,7 @@
         "软件开发",
         "Amoo"
       ],
-      "summary": "专为 StepX Neo 设计的实时语音操控应用。0.0.5 在 StepX Neo 上测试个人停止词检测。独立合成口播三轮确认生效 22/30，起声后 200 ms 内生效 0/30，话音结束后 200 ms 内生效 20/30。仍有漏停和误停，Amoo 唤起返回 40002。",
+      "summary": "专为 StepX Neo 设计的实时语音操控应用。0.1.0 已在 StepX Neo 上安装，支持悬浮开关、离线滚动和确认点选。交付包复测 32 条合成口令，起声后 200 ms 内生效 0/32，话音结束后 30/32。8 次干扰中误停 2 次。",
       "path": null,
       "url": "https://github.com/JiayuStudio/VoxLeap"
     },
