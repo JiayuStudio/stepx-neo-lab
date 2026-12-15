@@ -5302,7 +5302,7 @@
         "软件开发",
         "Amoo"
       ],
-      "summary": "专为 StepX Neo 设计的实时语音操控应用。离线口令可滚动与换向，原始增益下 25/30 条确认生效，短词漏停和 Amoo 唤起待解决。",
+      "summary": "专为 StepX Neo 设计的实时语音操控应用。已移植部分快捷口令逻辑，独立测试列表中三轮共 30 条合成口令均有对应绘制变化，停止延迟与 Amoo 唤起待解决。",
       "path": null,
       "url": "https://github.com/JiayuStudio/VoxLeap"
     },
