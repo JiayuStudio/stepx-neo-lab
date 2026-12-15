@@ -4,11 +4,11 @@
 
 专为 StepX Neo 设计的实时语音操控应用。希望你能一边浏览列表，一边说“往下滑……停，往回一点，打开第二个”，由手机在本地听懂指令、找到目标并执行。
 
-**进度 · 2026-12-16**　0.1.0 已在 StepX Neo 上安装，支持悬浮开关、离线滚动和确认点选。交付包复测 32 条合成口令，起声后 200 ms 内生效 0/32，话音结束后 30/32。8 次干扰中误停 2 次。
+**进度 · 2026-12-16**　0.2.0 将声控扩展到整机导航、按名称打开应用、屏幕编号、九宫格定位和离线听写。已在 StepX Neo 实测系统导航与部分应用，第三方复杂页面仍需逐项验证。
 
-**下一步**　补充真人轻声、近音和环境噪声测试，验证长时间收音、列表变化及手动接管。
+**下一步**　验证浏览器、文件管理、地图和媒体场景，复测真人口令与近音误触。
 
-[0.1.0 使用与实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V010.md) · [3.6 语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE36.md) · [Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
+[0.2.0 整机操控](https://github.com/JiayuStudio/VoxLeap/blob/main/V020.md) · [0.1.0 使用与实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V010.md) · [3.6 语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE36.md) · [Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
 
 ---
 
