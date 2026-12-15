@@ -207,7 +207,7 @@
       ],
       "repository": "https://github.com/JiayuStudio/VoxLeap",
       "category": "实时语音操控",
-      "status": "research",
+      "status": "prototype",
       "artifact_type": "app",
       "content_origin": "jiayu_studio",
       "updated": "2026-12-16",
@@ -5302,7 +5302,7 @@
         "软件开发",
         "Amoo"
       ],
-      "summary": "专为 StepX Neo 设计的实时语音操控应用。已完成首轮调研，查看开发进度与响应测试方法。",
+      "summary": "专为 StepX Neo 设计的实时语音操控应用。真机已验证跨应用节点点击和短时后台收音，Amoo 唤起待解决。",
       "path": null,
       "url": "https://github.com/JiayuStudio/VoxLeap"
     },
