@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [Neo 背屏开发](../guides/neo-matrix/README.md) | `硬件开发` `软件开发` `开发实战` | 理解 17×23 灰度点阵与播放流程，附 Step Studio 示例和开发视频。 |
 | [Neo 纯边框保护框](../research/neo-slim-bumper/README.md) | `硬件开发` | 原创参数化边框研究，提供 STEP 实体、打印模型与源码。v0.1.4 待打印和实机试装。 |
-| [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap) | `软件开发` `离线语音` | 专为 StepX Neo 设计的实时语音操控应用。0.2.0 将声控扩展到整机导航、按名称打开应用、屏幕编号、九宫格定位和离线听写。已在 StepX Neo 实测系统导航与部分应用，第三方复杂页面仍需逐项验证。 [进度记录](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) |
+| [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap) | `软件开发` `离线语音` | 专为 StepX Neo 设计的实时语音操控应用。0.3.0 支持跨应用连续口令、页面概览、短时指代和改口纠正。微信底栏、浏览器搜索框、相册切换和高德路线入口已在 StepX Neo 上静音验证。抖音搜索未通过，起声后 200 毫秒内生效仍未达标。 [进度记录](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) |
 | [Agent Touch](../guides/neo-agent-touch/README.md) | `软件开发` `Amoo` | 通过聊天与侧边对话执行手机任务，查看安装说明、源码和已验证范围。 |
 | [拓麻歌子](../guides/neo-pet/README.md) | `软件开发` `硬件开发` | 八位原创点阵伙伴，把喂食、成长、换装与互动带到 Neo 背屏。 |
 | [宝可梦荒野 · Neo 中文适配](../guides/pokewilds/README.md) | `软件开发` | 保留原作与运行层出处，提供中文适配、安装说明和背屏联动记录。 |
