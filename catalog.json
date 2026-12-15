@@ -1,7 +1,7 @@
 {
   "title": "StepX Neo 研究所",
   "maintainer": "JiayuStudio",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "projects": [
     {
       "title": "免 ROOT 使用 Google Play：GBox 手机教程",
@@ -196,6 +196,22 @@
         "开发实战"
       ],
       "id": "chess"
+    },
+    {
+      "id": "voxleap",
+      "title": "声跃 · VoxLeap",
+      "section": "stepx-neo",
+      "tags": [
+        "软件开发",
+        "Amoo"
+      ],
+      "repository": "https://github.com/JiayuStudio/VoxLeap",
+      "category": "实时语音操控",
+      "status": "research",
+      "artifact_type": "app",
+      "content_origin": "jiayu_studio",
+      "updated": "2026-12-16",
+      "development": "https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md"
     },
     {
       "title": "Agent Touch",
@@ -5277,6 +5293,18 @@
       "summary": "原创参数化边框研究，提供 STEP 实体、打印模型与源码。v0.1.4 待打印和实机试装。",
       "path": "research/neo-slim-bumper/README.md",
       "version": "0.1.4"
+    },
+    {
+      "id": "voxleap",
+      "title": "声跃 · VoxLeap",
+      "section": "stepx-neo",
+      "tags": [
+        "软件开发",
+        "Amoo"
+      ],
+      "summary": "专为 StepX Neo 设计的实时语音操控应用。已完成首轮调研，查看开发进度与响应测试方法。",
+      "path": null,
+      "url": "https://github.com/JiayuStudio/VoxLeap"
     },
     {
       "id": "agent",

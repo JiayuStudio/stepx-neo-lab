@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-16 · 声跃 VoxLeap
+
+- 在 StepX Neo 开发研究板块收录 [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)，公开[首轮调研与开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)。真机数据待测。
+
 ## 2026-12-09 · 音乐科技研究页
 
 - 音乐科技研究路线图已迁往 [家宇工作室独立音乐科技研究项目](https://github.com/JiayuStudio/music-technology-research)。研究所不再收录其进度表。

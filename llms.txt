@@ -12,6 +12,7 @@
 
 - [Neo 背屏开发](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/neo-matrix/README.md) | tags: 硬件开发, 软件开发, 开发实战
 - [Neo 纯边框保护框](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/research/neo-slim-bumper/README.md) | tags: 硬件开发
+- [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap) | tags: 软件开发, Amoo | [开发进度](https://raw.githubusercontent.com/JiayuStudio/VoxLeap/main/PROGRESS.md)
 - [Agent Touch](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/neo-agent-touch/README.md) | tags: 软件开发, Amoo
 - [拓麻歌子](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/neo-pet/README.md) | tags: 软件开发, 硬件开发
 - [宝可梦荒野 · Neo 中文适配](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/pokewilds/README.md) | tags: 软件开发

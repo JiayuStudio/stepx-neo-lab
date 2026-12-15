@@ -18,6 +18,7 @@ JIAYU STUDIO 的开发作品、原创教程与产品研究。按四大板块浏�
 
 - [Neo 背屏开发](guides/neo-matrix/README.md)　`硬件开发` `软件开发` `开发实战`
 - [Neo 纯边框保护框](research/neo-slim-bumper/README.md)　`硬件开发`
+- [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)　`软件开发` `Amoo` · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)
 - [Agent Touch](guides/neo-agent-touch/README.md)　`软件开发` `Amoo`
 - [拓麻歌子](guides/neo-pet/README.md)　`软件开发` `硬件开发`
 - [宝可梦荒野 · Neo 中文适配](guides/pokewilds/README.md)　`软件开发`
