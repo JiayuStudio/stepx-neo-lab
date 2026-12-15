@@ -5302,7 +5302,7 @@
         "软件开发",
         "Amoo"
       ],
-      "summary": "专为 StepX Neo 设计的实时语音操控应用。真机已验证跨应用节点点击和短时后台收音，Amoo 唤起待解决。",
+      "summary": "专为 StepX Neo 设计的实时语音操控应用。固定样式随机按钮测试中，视觉组从画面呈现到正确点击的 P95 为 140.44 ms，Amoo 唤起待解决。",
       "path": null,
       "url": "https://github.com/JiayuStudio/VoxLeap"
     },

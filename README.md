@@ -4,11 +4,11 @@
 
 专为 StepX Neo 设计的实时语音操控应用。希望你能一边浏览列表，一边说“往下滑……停，往回一点，打开第二个”，由手机在本地听懂指令、找到目标并执行。
 
-**进度 · 2026-12-16**　0.0.1 已在 Neo 真机完成三轮测试。断开 ADB 后，回执台每轮都收到一次点击，声跃在后台持续收音约 35 秒。Amoo 打开声跃时返回 40002，唤起与收音交接待解决。
+**进度 · 2026-12-16**　0.0.2 已完成 Neo 真机随机按钮测试。固定样式下，节点直点、节点加手势和视觉模板三组各 100 次均在 200 ms 内首次点对，视觉组 P95 为 140.44 ms。另有 30 次目标缺席，未误点。
 
-**下一步**　用随机目标分别测试控件和纯视觉定位。新画面出现到首次正确点击的目标为 200 ms，目前尚无这项实测值。
+**下一步**　测试离线中文语音和滚动打断。当前速度不含语音识别，Amoo 唤起仍返回 40002。
 
-[真机实测记录](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE1.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
+[第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
 
 ---
 
