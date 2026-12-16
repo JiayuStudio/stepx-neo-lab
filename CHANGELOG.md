@@ -2,7 +2,9 @@
 
 ## 2026-12-16 · 声跃 VoxLeap
 
-- 在 StepX Neo 开发研究板块收录 [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)，公开[首轮调研与开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)。真机数据待测。
+- 更新[0.5.0 真机实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V050.md)，覆盖十款应用、自然连续口令、轻声停止与复杂自绘页。
+
+- 在 StepX Neo 开发研究板块收录 [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)，公开[首轮调研与开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)。收录时尚未完成真机测试。
 
 ## 2026-12-09 · 音乐科技研究页
 
