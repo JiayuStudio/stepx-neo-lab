@@ -1,7 +1,7 @@
 {
   "title": "StepX Neo 研究所",
   "maintainer": "JiayuStudio",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "projects": [
     {
       "title": "免 ROOT 使用 Google Play：GBox 手机教程",
@@ -212,6 +212,26 @@
       "content_origin": "jiayu_studio",
       "updated": "2026-12-16",
       "development": "https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md"
+    },
+    {
+      "id": "minitoo-stereo",
+      "title": "MiniToo 双箱立体声",
+      "section": "stepx-neo",
+      "tags": [
+        "软件开发",
+        "硬件开发"
+      ],
+      "repository": "https://github.com/JiayuStudio/MiniToo-Stereo",
+      "category": "蓝牙双箱音频",
+      "status": "preview",
+      "artifact_type": "app",
+      "content_origin": "jiayu_studio",
+      "updated": "2026-12-17",
+      "development": "https://github.com/JiayuStudio/MiniToo-Stereo/blob/main/docs/development.md",
+      "version": "0.3.0",
+      "license": "MIT",
+      "release": "https://github.com/JiayuStudio/MiniToo-Stereo/releases/tag/v0.3.0",
+      "data": "https://github.com/JiayuStudio/MiniToo-Stereo/tree/main/data"
     },
     {
       "title": "Agent Touch",
@@ -5305,6 +5325,19 @@
       "summary": "专为 StepX Neo 设计的实时语音操控应用。0.6.0 已在 StepX Neo 上学会并重放 3 个导航任务。语音打开 15 款应用，13 款识别到所测页面的具体功能。12 次合成停止口令都停稳，尾音至停稳的中位耗时为 130 毫秒。",
       "path": null,
       "url": "https://github.com/JiayuStudio/VoxLeap"
+    },
+    {
+      "id": "minitoo-stereo",
+      "title": "MiniToo 双箱立体声",
+      "section": "stepx-neo",
+      "tags": [
+        "软件开发",
+        "硬件开发"
+      ],
+      "summary": "两台 MiniToo 分别显示 L 和 R。Mac 已实测蓝牙双箱分声道与自动校时。StepX Neo 可配对、写屏，当前系统只提供一路音乐输出。0.3.0 为 MIT 预览版，仍有已知 Bug。",
+      "path": null,
+      "url": "https://github.com/JiayuStudio/MiniToo-Stereo",
+      "version": "0.3.0"
     },
     {
       "id": "agent",

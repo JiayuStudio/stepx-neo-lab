@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-17 · MiniToo 双箱立体声
+
+- 收录 [MiniToo 双箱立体声](https://github.com/JiayuStudio/MiniToo-Stereo)，提供 [macOS 和 Android 测试包](https://github.com/JiayuStudio/MiniToo-Stereo/releases/tag/v0.3.0)、[开发记录](https://github.com/JiayuStudio/MiniToo-Stereo/blob/main/docs/development.md)与[测试数据](https://github.com/JiayuStudio/MiniToo-Stereo/tree/main/data)。Mac 支持双箱播放，StepX Neo 已验证配对和写屏，双箱播放仍受系统路由限制。
+
 ## 2026-12-16 · 声跃 VoxLeap
 
 - 更新[0.6.0 真机实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V060.md)，记录示范学习、跨应用执行、离线屏幕文字识别和停止测试。

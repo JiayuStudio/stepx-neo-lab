@@ -37,6 +37,7 @@ MIT 不覆盖教程正文、研究笔记、图文截图、品牌素材，以及�
 - [Neo 背屏开发](guides/neo-matrix/README.md)　`硬件开发` `软件开发` `开发实战`
 - [Neo 纯边框保护框](research/neo-slim-bumper/README.md)　`硬件开发`
 - [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)　`软件开发` `离线语音` · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)
+- [MiniToo 双箱立体声](https://github.com/JiayuStudio/MiniToo-Stereo)　`软件开发` `硬件开发` · [下载预览版](https://github.com/JiayuStudio/MiniToo-Stereo/releases/tag/v0.3.0) · [开发与实测](https://github.com/JiayuStudio/MiniToo-Stereo/blob/main/docs/development.md) · Mac 支持双箱，Neo 已验证配对和写屏
 - [Agent Touch](guides/neo-agent-touch/README.md)　`软件开发` `Amoo`
 - [拓麻歌子](guides/neo-pet/README.md)　`软件开发` `硬件开发`
 - [宝可梦荒野 · Neo 中文适配](guides/pokewilds/README.md)　`软件开发`
