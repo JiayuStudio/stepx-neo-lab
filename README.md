@@ -1,6 +1,20 @@
 # StepX Neo 研究所
 
-## 当前开发项目 · [声跃 VoxLeap](https://github.com/JiayuStudio/VoxLeap)
+## 当前开发项目
+
+### [MiniToo 双箱立体声](https://github.com/JiayuStudio/MiniToo-Stereo)
+
+把两只 STEPX MiniToo 组成一对蓝牙立体声音箱，机身小屏分别显示 L 和 R。Mac 和 StepX Neo 各自直连音箱。
+
+[![Mac 左右两侧的 MiniToo 分别显示 L 和 R](https://raw.githubusercontent.com/JiayuStudio/MiniToo-Stereo/v0.3.0/docs/photos/pair.jpg)](https://github.com/JiayuStudio/MiniToo-Stereo)
+
+**进度 · 2026-12-17**　0.3.0 预览版已开源，仍有已知 Bug。Mac 已实测左右分声道、自动校时和音量联动。StepX Neo 已能配对两只音箱并分别更新小屏。实测两条音轨仍走同一个蓝牙输出，暂时无法双箱播放。
+
+**下一步**　继续研究 StepX Neo 免 root 的双路音频输出，验证左右声道能否独立播放并保持同步。
+
+[下载 Mac 和 Android 预览版](https://github.com/JiayuStudio/MiniToo-Stereo/releases/tag/v0.3.0) · [开发历程与踩坑记录](https://github.com/JiayuStudio/MiniToo-Stereo/blob/main/docs/development.md) · [实验数据](https://github.com/JiayuStudio/MiniToo-Stereo/tree/main/data) · [MIT 许可](https://github.com/JiayuStudio/MiniToo-Stereo/blob/main/LICENSE)
+
+### [声跃 VoxLeap](https://github.com/JiayuStudio/VoxLeap)
 
 专为 StepX Neo 设计的实时语音操控应用。希望你能一边浏览列表，一边说“往下滑……停，往回一点，打开第二个”，由手机在本地听懂指令、找到目标并执行。
 
