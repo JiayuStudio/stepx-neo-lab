@@ -4,11 +4,11 @@
 
 专为 StepX Neo 设计的实时语音操控应用。希望你能一边浏览列表，一边说“往下滑……停，往回一点，打开第二个”，由手机在本地听懂指令、找到目标并执行。
 
-**进度 · 2026-12-16**　0.5.0 在 StepX Neo 上静音测试了 10 款应用，其中 8 款能识别所测页面的具体功能。预先指定目标时，45 个复杂自绘页面全部在 200 毫秒内首次点对。12 次合成轻声口令中有 10 次停住，仍有漏停。从起声到操作生效尚未达到 200 毫秒。
+**进度 · 2026-12-16**　0.6.0 已在 StepX Neo 上学会并重放 3 个导航任务。语音打开 15 款应用，13 款识别到所测页面的具体功能。12 次合成停止口令都停稳，尾音至停稳的中位耗时为 130 毫秒。
 
-**下一步**　减少连续说话时的漏停，排查办公应用启动问题，补测真人轻声、背景对话和抖音自动播放场景。
+**下一步**　补测真人轻声、背景对话和动态页面，扩大能稳定重放的跨应用任务范围。
 
-[0.5.0 十款应用与连续语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V050.md) · [0.4.0 视觉与停止实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V040.md) · [0.3.0 跨应用实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V030.md) · [0.2.0 整机操控](https://github.com/JiayuStudio/VoxLeap/blob/main/V020.md) · [0.1.0 使用与实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V010.md) · [3.6 语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE36.md) · [Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
+[0.6.0 任务学习与跨应用实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V060.md) · [0.5.0 十款应用与连续语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V050.md) · [0.4.0 视觉与停止实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V040.md) · [0.3.0 跨应用实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V030.md) · [0.2.0 整机操控](https://github.com/JiayuStudio/VoxLeap/blob/main/V020.md) · [0.1.0 使用与实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V010.md) · [3.6 语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE36.md) · [Freefall 移植实测](https://github.com/JiayuStudio/VoxLeap/blob/main/FREEFALL.md) · [第三阶段语音实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE3.md) · [第二阶段实测](https://github.com/JiayuStudio/VoxLeap/blob/main/PHASE2.md) · [开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md) · [可行性研究](https://github.com/JiayuStudio/VoxLeap/blob/main/FEASIBILITY.md) · [测试方法](https://github.com/JiayuStudio/VoxLeap/blob/main/BENCHMARK.md)
 
 ---
 

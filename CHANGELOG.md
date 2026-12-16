@@ -2,6 +2,8 @@
 
 ## 2026-12-16 · 声跃 VoxLeap
 
+- 更新[0.6.0 真机实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V060.md)，记录示范学习、跨应用执行、离线屏幕文字识别和停止测试。
+
 - 更新[0.5.0 真机实测](https://github.com/JiayuStudio/VoxLeap/blob/main/V050.md)，覆盖十款应用、自然连续口令、轻声停止与复杂自绘页。
 
 - 在 StepX Neo 开发研究板块收录 [声跃 · VoxLeap](https://github.com/JiayuStudio/VoxLeap)，公开[首轮调研与开发进度](https://github.com/JiayuStudio/VoxLeap/blob/main/PROGRESS.md)。收录时尚未完成真机测试。
