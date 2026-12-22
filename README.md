@@ -2,6 +2,14 @@
 
 ## 当前开发项目
 
+### [JIAYU CodeVerify · Step Code 的本地验收插件](guides/step-code-codeverify/README.md)
+
+CodeVerify 让 Step 5 在交付前多做一次可核对的检查。你照常提需求。Agent 从原话提取验收条件，把条件和成品路径交给本机程序。程序只读文件，独立计算，把具体差异发回 Agent。Agent 可以据此修改，再用同一组条件复查。
+
+**实现 · 0.5.1-rc.4 社区测试版**　Skill 提供调用指引，Python 通过 MCP 提供检查工具。是否触发取决于当次任务。每次检查只对本次读取的文件和已覆盖的条件有效。
+
+[工作流程](guides/step-code-codeverify/README.md) · [源码与算法](guides/step-code-codeverify/ARCHITECTURE.md) · [安装与授权](guides/step-code-codeverify/INSTALL.md) · [插件市场](guides/step-code-codeverify/MARKETPLACE.md) · [三组实测](guides/step-code-codeverify/TESTS.md)
+
 ### [MiniToo 双箱立体声](https://github.com/JiayuStudio/MiniToo-Stereo)
 
 把两只 STEPX MiniToo 组成一对蓝牙立体声音箱，机身小屏分别显示 L 和 R。Mac 和 StepX Neo 各自直连音箱。
@@ -71,6 +79,7 @@ MIT 不覆盖教程正文、研究笔记、图文截图、品牌素材，以及�
 
 整理 Amoo、Step Studio 与相关产品资料，保留来源和核查日期。
 
+- [JIAYU CodeVerify · Step Code 交付前自检](guides/step-code-codeverify/README.md)　`Step Code` `软件开发` `开发实战`
 - [Amoo 能力研究](guides/amoo-capabilities/README.md)　`Amoo` `产品资料`
 - [Amoo 使用资料](library/amoo/README.md)　`Amoo` `产品资料`
 - [Step Studio 官方知识库](official/step-studio-knowledge/README.md)　`产品资料` `Step Studio 程序开发`

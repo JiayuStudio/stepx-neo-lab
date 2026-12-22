@@ -1,7 +1,7 @@
 {
   "title": "StepX Neo 研究所",
   "maintainer": "JiayuStudio",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "projects": [
     {
       "title": "免 ROOT 使用 Google Play：GBox 手机教程",
@@ -98,6 +98,23 @@
         "硬件开发"
       ],
       "id": "pet"
+    },
+    {
+      "id": "step-code-codeverify",
+      "title": "JIAYU CodeVerify · Step Code 的本地验收插件",
+      "section": "stepfun",
+      "tags": [
+        "Step Code",
+        "软件开发",
+        "开发实战"
+      ],
+      "version": "0.5.1-rc.4",
+      "guide": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/README.md",
+      "category": "Step Code 自定义插件",
+      "date": "2026-12-22",
+      "content_origin": "jiayu_studio",
+      "artifact_type": "tool",
+      "evidence": "Step 5 同提示词三项对照，每组各一次。具体条件和未验项见 TESTS.md。"
     },
     {
       "title": "Amoo 能力研究",
@@ -560,17 +577,17 @@
       ]
     },
     "counts": {
-      "local_documents": 194,
+      "local_documents": 202,
       "external_references": 3,
       "by_root": {
         "courses": 112,
-        "guides": 59,
+        "guides": 67,
         "official": 5,
         "library": 17,
         "research": 1
       },
       "archived": 45,
-      "supporting_references": 24
+      "supporting_references": 27
     },
     "documents": [
       {
@@ -5186,6 +5203,190 @@
         "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/research/neo-slim-bumper/README.md",
         "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/research/neo-slim-bumper/README.md",
         "inventory_checked": "2026-11-17"
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/INSTALL.md",
+        "title": "第一次安装",
+        "path": "guides/step-code-codeverify/INSTALL.md",
+        "kind": "learning_document",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/INSTALL.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/INSTALL.md",
+        "sha256": "12bc8e9d6a7232d3ce7b225cb54e9f675bc7d79c65f3c42efe9c69b2ac555d9c",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "single_paired_trials_and_local_checks",
+        "source_notes": "JIAYU STUDIO 独立开发。限所列版本、源码、本地实测及明确标注的范围。",
+        "verification_record": "guides/step-code-codeverify/TESTS.md",
+        "replacement_path": null,
+        "retirement_reason": null
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/README.md",
+        "title": "JIAYU CodeVerify · Step Code 的本地验收插件",
+        "path": "guides/step-code-codeverify/README.md",
+        "kind": "learning_document",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/README.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/README.md",
+        "sha256": "114cf4e01a101dd403890c34aaf35fe292d506121853741e6665dee3ca3531d4",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "single_paired_trials_and_local_checks",
+        "source_notes": "JIAYU STUDIO 独立开发。限所列版本、源码、本地实测及明确标注的范围。",
+        "verification_record": "guides/step-code-codeverify/TESTS.md",
+        "replacement_path": null,
+        "retirement_reason": null
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/TESTS.md",
+        "title": "同一句需求，Step 5 开关插件各做一次",
+        "path": "guides/step-code-codeverify/TESTS.md",
+        "kind": "learning_document",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/TESTS.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/TESTS.md",
+        "sha256": "8e0fa630a86b294dda81a27c65a21d33f908639e112e355432a4783bbb874d41",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "single_paired_trials_and_local_checks",
+        "source_notes": "JIAYU STUDIO 独立开发。限所列版本、源码、本地实测及明确标注的范围。",
+        "verification_record": "guides/step-code-codeverify/TESTS.md",
+        "replacement_path": null,
+        "retirement_reason": null
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/codeverify-stepcode/PRINCIPLES.md",
+        "title": "一次授权，逐件核对",
+        "path": "guides/step-code-codeverify/codeverify-stepcode/PRINCIPLES.md",
+        "kind": "supporting_reference",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/codeverify-stepcode/PRINCIPLES.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/codeverify-stepcode/PRINCIPLES.md",
+        "sha256": "d1c97f115dd931453c58c9addf17c7c72faf70044e6e66b3373e8b4ae42499c5",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "single_paired_trials_and_local_checks",
+        "source_notes": "JIAYU STUDIO 独立开发。限所列版本、源码、本地实测及明确标注的范围。",
+        "verification_record": "guides/step-code-codeverify/TESTS.md",
+        "replacement_path": null,
+        "retirement_reason": null
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/codeverify-stepcode/README.md",
+        "title": "JIAYU CodeVerify · Step Code 本地候选版 0.5.1-rc.4",
+        "path": "guides/step-code-codeverify/codeverify-stepcode/README.md",
+        "kind": "supporting_reference",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/codeverify-stepcode/README.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/codeverify-stepcode/README.md",
+        "sha256": "dfab64acc6f70cd7bb38453ac9f23930c478b97e59be612e3dc5b3c9da353aa1",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "single_paired_trials_and_local_checks",
+        "source_notes": "JIAYU STUDIO 独立开发。限所列版本、源码、本地实测及明确标注的范围。",
+        "verification_record": "guides/step-code-codeverify/TESTS.md",
+        "replacement_path": null,
+        "retirement_reason": null
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/codeverify-stepcode/skills/codeverify-lab/SKILL.md",
+        "title": "SKILL",
+        "path": "guides/step-code-codeverify/codeverify-stepcode/skills/codeverify-lab/SKILL.md",
+        "kind": "supporting_reference",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/codeverify-stepcode/skills/codeverify-lab/SKILL.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/codeverify-stepcode/skills/codeverify-lab/SKILL.md",
+        "sha256": "d9a689fbcff454234c716ac3a9e8bca27a87d294419145e6cba7c3044e74365c",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "single_paired_trials_and_local_checks",
+        "source_notes": "JIAYU STUDIO 独立开发。限所列版本、源码、本地实测及明确标注的范围。",
+        "verification_record": "guides/step-code-codeverify/TESTS.md",
+        "replacement_path": null,
+        "retirement_reason": null
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/ARCHITECTURE.md",
+        "title": "从 Step 5 的一次工具调用到一份验收结果",
+        "path": "guides/step-code-codeverify/ARCHITECTURE.md",
+        "kind": "learning_document",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/ARCHITECTURE.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/ARCHITECTURE.md",
+        "sha256": "205317d097f03ce826b1fbab14eb3a0d806b2ed58ba67834dc702a3d2729544a",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "single_paired_trials_and_local_checks",
+        "source_notes": "JIAYU STUDIO 独立开发。限所列版本、源码、本地实测及明确标注的范围。",
+        "verification_record": "guides/step-code-codeverify/TESTS.md",
+        "replacement_path": null,
+        "retirement_reason": null
+      },
+      {
+        "id": "doc:guides/step-code-codeverify/MARKETPLACE.md",
+        "title": "怎么把 CodeVerify 分发给 Step Code 用户",
+        "path": "guides/step-code-codeverify/MARKETPLACE.md",
+        "kind": "learning_document",
+        "audience": [
+          "human",
+          "agent"
+        ],
+        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/MARKETPLACE.md",
+        "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/MARKETPLACE.md",
+        "sha256": "3da230b23d5ff74c951caab9c235eb6b20557524ee83ffdf858dbf40928e22e4",
+        "content_status": "indexed",
+        "availability_status": "review_required",
+        "inventory_checked": "2026-12-22",
+        "last_official_verified": null,
+        "official_sources": [],
+        "evidence_scope": "local_marketplace_install_only",
+        "source_notes": "本地隔离安装已核对。GitHub 远程安装和默认市场收录待确认。",
+        "verification_record": "guides/step-code-codeverify/MARKETPLACE.md",
+        "replacement_path": null,
+        "retirement_reason": null
       }
     ],
     "external_documents": [
@@ -5446,6 +5647,19 @@
       ],
       "summary": "独立选修，学习申请密钥、填写客户端配置和验证第一次调用。",
       "path": "guides/deepseek-api/README.md"
+    },
+    {
+      "id": "step-code-codeverify",
+      "title": "JIAYU CodeVerify · Step Code 的本地验收插件",
+      "section": "stepfun",
+      "tags": [
+        "Step Code",
+        "软件开发",
+        "开发实战"
+      ],
+      "version": "0.5.1-rc.4",
+      "path": "guides/step-code-codeverify/README.md",
+      "summary": "Skill 引导 Agent 提取条件，MCP 服务只读检查成品并返回差异。附源码、流程图与实测记录。"
     },
     {
       "id": "amoo-research",

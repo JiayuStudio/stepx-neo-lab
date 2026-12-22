@@ -1,0 +1,17 @@
+{
+  "id": "codeverify-lab",
+  "name": "JIAYU CodeVerify · 验收实验室",
+  "version": "0.5.1-rc.4",
+  "description": "在交付前按原始要求检查成品。可核对计费结果、推箱子关卡、图片尺寸、三维外形和常用文件结构。仅限一个事先授权的本地目录。",
+  "skills": [
+    "skills"
+  ],
+  "mcpServers": {
+    "local": {
+      "command": "sh",
+      "args": [
+        "start.sh"
+      ]
+    }
+  }
+}

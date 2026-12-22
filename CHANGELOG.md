@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-22 · JIAYU CodeVerify
+
+- 新增 [JIAYU CodeVerify](guides/step-code-codeverify/README.md) 0.5.1-rc.4，说明 [Skill 与 MCP 的调用流程及算法](guides/step-code-codeverify/ARCHITECTURE.md)。提供[安装说明](guides/step-code-codeverify/INSTALL.md)、[研究所插件市场清单与分发说明](guides/step-code-codeverify/MARKETPLACE.md)及[对照实测](guides/step-code-codeverify/TESTS.md)。
+
 ## 2026-12-17 · MiniToo 双箱立体声
 
 - 收录 [MiniToo 双箱立体声](https://github.com/JiayuStudio/MiniToo-Stereo)，提供 [macOS 和 Android 测试包](https://github.com/JiayuStudio/MiniToo-Stereo/releases/tag/v0.3.0)、[开发记录](https://github.com/JiayuStudio/MiniToo-Stereo/blob/main/docs/development.md)与[测试数据](https://github.com/JiayuStudio/MiniToo-Stereo/tree/main/data)。Mac 支持双箱播放，StepX Neo 已验证配对和写屏，双箱播放仍受系统路由限制。

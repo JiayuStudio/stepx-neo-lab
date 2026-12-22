@@ -1,0 +1,11 @@
+{
+  "name": "stepx-neo-lab",
+  "description": "StepX Neo 研究所 · JIAYU STUDIO 社区插件",
+  "plugins": [
+    {
+      "name": "codeverify-lab",
+      "description": "JIAYU CodeVerify · 按原始要求只读检查本地交付文件。macOS，使用前需用 Python 3.11+ 运行 prepare.py 授权项目。",
+      "source": "./guides/step-code-codeverify/codeverify-stepcode"
+    }
+  ]
+}
