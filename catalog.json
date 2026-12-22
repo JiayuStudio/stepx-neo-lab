@@ -109,7 +109,7 @@
         "开发实战"
       ],
       "version": "0.5.1-rc.4",
-      "guide": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/README.md",
+      "guide": "https://github.com/JiayuStudio/CodeVerify",
       "category": "Step Code 自定义插件",
       "date": "2026-12-22",
       "content_origin": "jiayu_studio",
@@ -5236,9 +5236,9 @@
           "human",
           "agent"
         ],
-        "human_url": "https://github.com/JiayuStudio/stepx-neo-lab/blob/main/guides/step-code-codeverify/README.md",
+        "human_url": "https://github.com/JiayuStudio/CodeVerify",
         "raw_url": "https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/README.md",
-        "sha256": "114cf4e01a101dd403890c34aaf35fe292d506121853741e6665dee3ca3531d4",
+        "sha256": "9310a0d36d5e73df4ad2a8dfbf5d4e62e15f00895304b31ed55168d4131afef0",
         "content_status": "indexed",
         "availability_status": "review_required",
         "inventory_checked": "2026-12-22",

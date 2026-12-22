@@ -1,5 +1,9 @@
 # JIAYU CodeVerify · Step Code 的本地验收插件
 
+> **[CodeVerify 已迁至独立仓库](https://github.com/JiayuStudio/CodeVerify)**　[下载与更新](https://github.com/JiayuStudio/CodeVerify/releases) · [安装说明](https://github.com/JiayuStudio/CodeVerify/blob/main/INSTALL.md) · [反馈问题](https://github.com/JiayuStudio/CodeVerify/issues)
+>
+> 以下为研究所 0.5.1-rc.4 兼容资料。原有来源和下载链接保留，已安装同一版本的用户无需重装。新用户请从独立项目安装。
+
 **JIAYU STUDIO　/　macOS 社区测试版　/　0.5.1-rc.4**
 
 CodeVerify 让 Step Code 里的 Agent 在交付前核对实际文件。Step 5 可以把**原始需求里的验收条件**和**刚生成的文件路径**交给本机程序独立核对，拿到具体差异，再决定怎么修改、复测和交付。

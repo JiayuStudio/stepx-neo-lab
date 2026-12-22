@@ -29,7 +29,7 @@
 
 ## 阶跃星辰产品研究
 
-- [JIAYU CodeVerify · Step Code 的本地验收插件](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/step-code-codeverify/README.md) | tags: Step Code, 软件开发, 开发实战
+- [JIAYU CodeVerify · Step Code 的本地验收插件](https://raw.githubusercontent.com/JiayuStudio/CodeVerify/main/README.md) | tags: Step Code, 软件开发, 开发实战
 - [Amoo 能力研究](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/guides/amoo-capabilities/README.md) | tags: Amoo, 产品资料
 - [Amoo 使用资料](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/library/amoo/README.md) | tags: Amoo, 产品资料
 - [Step Studio 官方知识库](https://raw.githubusercontent.com/JiayuStudio/stepx-neo-lab/main/official/step-studio-knowledge/README.md) | tags: 产品资料, Step Studio 程序开发

@@ -2,13 +2,11 @@
 
 ## 当前开发项目
 
-### [JIAYU CodeVerify · Step Code 的本地验收插件](guides/step-code-codeverify/README.md)
+### [JIAYU CodeVerify · Step Code 的本地验收插件](https://github.com/JiayuStudio/CodeVerify)
 
-CodeVerify 让 Step 5 在交付前多做一次可核对的检查。你照常提需求。Agent 从原话提取验收条件，把条件和成品路径交给本机程序。程序只读文件，独立计算，把具体差异发回 Agent。Agent 可以据此修改，再用同一组条件复查。
+CodeVerify 已独立维护。Agent 可以按原始要求检查交付文件、定位差异，再修改和复查。研究所保留 0.5.1-rc.4 的兼容入口，已安装同一版本无需重复安装。
 
-**实现 · 0.5.1-rc.4 社区测试版**　Skill 提供调用指引，Python 通过 MCP 提供检查工具。是否触发取决于当次任务。每次检查只对本次读取的文件和已覆盖的条件有效。
-
-[工作流程](guides/step-code-codeverify/README.md) · [源码与算法](guides/step-code-codeverify/ARCHITECTURE.md) · [安装与授权](guides/step-code-codeverify/INSTALL.md) · [插件市场](guides/step-code-codeverify/MARKETPLACE.md) · [三组实测](guides/step-code-codeverify/TESTS.md)
+[独立项目](https://github.com/JiayuStudio/CodeVerify) · [下载与更新](https://github.com/JiayuStudio/CodeVerify/releases) · [原理与流程图](https://github.com/JiayuStudio/CodeVerify#在后台做了什么) · [安装与授权](https://github.com/JiayuStudio/CodeVerify/blob/main/INSTALL.md) · [研究所原版](guides/step-code-codeverify/README.md)
 
 ### [MiniToo 双箱立体声](https://github.com/JiayuStudio/MiniToo-Stereo)
 
